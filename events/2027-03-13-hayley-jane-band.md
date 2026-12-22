@@ -9,6 +9,7 @@ link: https://www.eventbrite.com/e/hayley-jane-band-at-backstage-nag-tickets-200
 linkText: Get tickets
 image: /img/events/2027-03-13-hayley-jane-band.jpg
 thumb: /img/events/2027-03-13-hayley-jane-thumb.jpg
+band: /img/events/2027-03-13-hayley-jane-thumb.jpg
 ---
 
 Hayley Jane brings her full band to Backstage @ NAG! A small place for Big acts.
