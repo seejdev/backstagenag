@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ---
 <article class="container py-5 bsn-event">
   <a class="text-body-secondary small" href="/events/">&larr; All shows</a>
-  <div class="row g-5 mt-1 align-items-start">
+  <div class="row g-5 mt-1 align-items-stretch">
     <div class="col-md-5 order-2 order-md-1">
       {%- if video %}
       <video class="bsn-event-video" src="{{ video }}" controls playsinline preload="metadata" poster="{{ videoPoster or image }}"></video>
@@ -12,7 +12,7 @@ layout: layouts/base.njk
       {%- endif %}
     </div>
     <div class="col order-1 order-md-2">
-      <div class="d-flex flex-column flex-md-row gap-4 align-items-start">
+      <div class="d-flex flex-column flex-md-row gap-4 align-items-stretch">
         <div class="flex-grow-1">
           <h1 class="display-3 mb-1">{{ title }}</h1>
           {%- if genre %}<p class="text-uppercase text-body-secondary small">{{ genre }}</p>{%- endif %}

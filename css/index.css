@@ -192,4 +192,4 @@ h1, h2, h3, .display-3, .display-4, .bsn-brand {
 .bsn-hero .bsn-tagline { margin-top: 1.4rem; margin-bottom: 0.4rem; font-size: 1.25rem; letter-spacing: 0.06em; font-weight: 500; }
 
 .bsn-band { width: 100%; max-width: 28rem; border-radius: 0.5rem; display: block; }
-.bsn-band-small { width: 280px; max-width: 100%; border-radius: 0.5rem; display: block; }
+.bsn-band-small { width: auto; height: 100%; max-width: 320px; border-radius: 0.5rem; object-fit: cover; display: block; align-self: stretch; }
